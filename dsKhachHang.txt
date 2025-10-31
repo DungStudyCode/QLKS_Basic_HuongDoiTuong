@@ -1,0 +1,3 @@
+Ho ten: Nguyen Tien Dung, Tuoi: 20, So CMND: 12345, Loai phong: A, So ngay thue: 10
+Ho ten: Phan Duy Tuong, Tuoi: 19, So CMND: 23456, Loai phong: B, So ngay thue: 10
+Ho ten: Duong Trong Hieu, Tuoi: 19, So CMND: 34567, Loai phong: C, So ngay thue: 10
